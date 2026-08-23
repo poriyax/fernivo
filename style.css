@@ -1,0 +1,72 @@
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "inter", sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 100px;
+  background-color: #3b5d50;
+}
+
+.logo-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+}
+
+a:hover {
+  color: gray;
+}
+
+.user-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.logo-icon {
+  width: 48px;
+  height: 48px;
+}
+
+.user-icon,
+.cart-icon {
+  width: 24px;
+  height: 24px;
+}
+
+span {
+  font-size: 32px;
+  font-weight: 500;
+  color: white;
+}
+
+.user-btn,
+.cart-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
