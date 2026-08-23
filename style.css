@@ -1,3 +1,11 @@
+:root {
+  --primary-color: #3b5d50;
+  --secondary-color: #f4f4f4;
+  --accent-color: #ff6f61;
+  --text-color: #333;
+  --font-family: "inter", sans-serif;
+}
+
 *,
 *::after,
 *::before {
@@ -7,7 +15,7 @@
 }
 
 body {
-  font-family: "inter", sans-serif;
+  font-family: var(--font-family);
 }
 
 header {
@@ -15,7 +23,7 @@ header {
   justify-content: space-between;
   align-items: center;
   padding: 20px 100px;
-  background-color: #3b5d50;
+  background-color: var(--primary-color);
 }
 
 .logo-btn {
@@ -39,7 +47,7 @@ a {
 }
 
 a:hover {
-  color: gray;
+  color: var(--secondary-color);
 }
 
 .user-actions {
